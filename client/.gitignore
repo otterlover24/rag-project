@@ -17,6 +17,7 @@
 
 # production
 /build
+/dist
 
 # misc
 .DS_Store
@@ -32,13 +33,14 @@ yarn-error.log*
 .env*
 !.env.example
 
-# vercel
+# vercel / turbo
 .vercel
+.turbo
 
 # typescript
 *.tsbuildinfo
 next-env.d.ts
 
 # caches
-.turbo
 .eslintcache
+.stylelintcache
