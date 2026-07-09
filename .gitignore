@@ -1,0 +1,58 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# IDE / editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs / debug
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# --- Client (Next.js) ---
+client/node_modules/
+client/.pnp
+client/.pnp.*
+client/.yarn/*
+client/.next/
+client/out/
+client/build/
+client/coverage/
+client/.vercel/
+client/*.tsbuildinfo
+client/next-env.d.ts
+
+# --- Server (Python / Poetry) ---
+server/__pycache__/
+server/**/__pycache__/
+server/*.py[cod]
+server/*$py.class
+server/*.egg-info/
+server/.eggs/
+server/dist/
+server/build/
+server/.venv/
+server/venv/
+server/.pytest_cache/
+server/.mypy_cache/
+server/.ruff_cache/
+server/.coverage
+server/htmlcov/
+server/.tox/
+server/.nox/
+
+# Local tooling
+*.pem
+.cursor/
