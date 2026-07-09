@@ -21,38 +21,47 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# --- Client (Next.js) ---
-client/node_modules/
-client/.pnp
-client/.pnp.*
-client/.yarn/*
-client/.next/
-client/out/
-client/build/
-client/coverage/
-client/.vercel/
-client/*.tsbuildinfo
-client/next-env.d.ts
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Next.js / frontend build
+.next/
+out/
+build/
+dist/
+coverage/
+.vercel/
+.turbo/
+*.tsbuildinfo
+next-env.d.ts
+
+# Testing / caches
+.eslintcache
+.stylelintcache
+*.pem
 
 # --- Server (Python / Poetry) ---
-server/__pycache__/
-server/**/__pycache__/
-server/*.py[cod]
-server/*$py.class
-server/*.egg-info/
-server/.eggs/
-server/dist/
-server/build/
-server/.venv/
-server/venv/
-server/.pytest_cache/
-server/.mypy_cache/
-server/.ruff_cache/
-server/.coverage
-server/htmlcov/
-server/.tox/
-server/.nox/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
 
 # Local tooling
-*.pem
 .cursor/
